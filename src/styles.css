@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background: #f9f9f9;
+}
+
+h1,
+h2 {
+    color: #333;
+}
+
+#results,
+#reading-list {
+    margin-top: 20px;
+}
+
+div {
+    border: 1px solid #ddd;
+    padding: 10px;
+    margin: 5px 0;
+    background: #fff;
+}
+
+button {
+    margin-right: 5px;
+    padding: 5px 10px;
+    cursor: pointer;
+}
